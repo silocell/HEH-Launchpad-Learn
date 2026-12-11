@@ -11,52 +11,53 @@ try{ var m = document.cookie.match(/(?:^|; )hl_theme=(dark|light|system)/), t = 
      if(t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t); }catch(e){}
 </script>
 <style>
-:root{ --bg:#f3f5fb; --card:#fff; --ink:#151a2d; --soft:#5b6380; --rule:#e2e6f2; --bar:#141a33; }
-@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --bg:#0e1120; --card:#171b2e; --ink:#e7eaf6; --soft:#9aa3c2; --rule:#272d47; --bar:#0a0d1a; } }
-:root[data-theme="dark"]{ --bg:#0e1120; --card:#171b2e; --ink:#e7eaf6; --soft:#9aa3c2; --rule:#272d47; --bar:#0a0d1a; }
+:root{ --bg:#FBF8F3; --card:#FDFCF9; --ink:#14172E; --soft:#424E99; --rule:#E0E3F4; --bar:#151932; }
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --bg:#0E1020; --card:#141831; --ink:#E7E9F6; --soft:#8E96CE; --rule:#21274D; --bar:#0A0C1A; } }
+:root[data-theme="dark"]{ --bg:#0E1020; --card:#141831; --ink:#E7E9F6; --soft:#8E96CE; --rule:#21274D; --bar:#0A0C1A; }
 *{box-sizing:border-box} html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
-.top{background:var(--bar);color:#fff;display:flex;align-items:center;gap:12px;padding:12px 18px}
-.top b{font-size:1.15rem} .top .sp{flex:1} .top a{color:#c7cbe0;font-size:.85rem;text-decoration:none}
-.top a:hover{color:#fff}
+.top{background:var(--bar);color:#FDFCF9;display:flex;align-items:center;gap:12px;padding:12px 18px}
+.top b{font-size:1.15rem} .top .sp{flex:1} .top a{color:#C2C7E5;font-size:.85rem;text-decoration:none}
+.top a:hover{color:#FDFCF9}
 .top b,.top a{white-space:nowrap}
 @media (max-width:480px){ .top{padding:12px 14px} .top .long{display:none} }
 main{max-width:1000px;margin:0 auto;padding:22px 16px 60px}
 h1{margin:0 0 4px} .muted{color:var(--soft)}
-.note{margin-top:16px;background:var(--card);border:1px solid var(--rule);border-left:4px solid #6366f1;border-radius:10px;padding:12px 14px;font-size:.9rem;color:var(--soft)}
+.note{margin-top:16px;background:var(--card);border:1px solid var(--rule);border-left:4px solid #848ED0;border-radius:10px;padding:12px 14px;font-size:.9rem;color:var(--soft)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:14px;margin-top:22px}
 .game{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:16px;color:var(--ink);text-decoration:none;transition:transform .15s,border-color .15s}
-.game:hover{transform:translateY(-2px);border-color:#6366f1}
-.icon{width:56px;height:56px;border-radius:14px;display:grid;place-items:center;font-size:1.8rem;flex:none;color:#fff}
+.game:hover{transform:translateY(-2px);border-color:#848ED0}
+.icon{width:56px;height:56px;border-radius:14px;display:grid;place-items:center;font-size:1.8rem;flex:none;color:#FDFCF9}
 .game b{display:block;font-size:1.08rem}
 .game p{margin:4px 0 6px;color:var(--soft);font-size:.9rem}
 .tags{display:flex;gap:6px;flex-wrap:wrap}
 .tag{font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;padding:2px 8px;border-radius:999px;background:var(--rule);color:var(--soft)}
 .mine{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
 .pill{background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:9px 16px;color:var(--ink);text-decoration:none;font-weight:700}
-.pill:hover{border-color:#6366f1}
+.pill:hover{border-color:#848ED0}
 footer{max-width:1000px;margin:0 auto;padding:0 16px 40px;color:var(--soft);font-size:.85rem}
 footer a{color:inherit}
 @media (prefers-reduced-motion: reduce){ .game{transition:none} .game:hover{transform:none} }
-.today{margin:14px 0 4px;padding:14px 16px;border-radius:16px;border:1px solid var(--rule,#ddd);background:var(--card,#fff)}
+.today{margin:14px 0 4px;padding:14px 16px;border-radius:16px;border:1px solid var(--rule,#F1E1C9);background:var(--card,#FDFCF9)}
 .today-top{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
 .today-bar{height:10px;border-radius:999px;background:color-mix(in srgb,currentColor 12%,transparent);overflow:hidden;margin:10px 0 6px}
-.today-bar i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,#16a34a,#06b6d4);transition:width .6s}
+.today-bar i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,#32876D,#32876D);transition:width .6s}
 .today small{opacity:.75}
 </style>
 <link rel="stylesheet" href="https://civilinitiatives.org/glass.css?b=20261102a">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap"><link rel="stylesheet" href="https://chausima.com/type.css?v=1"><script src="https://chausima.com/skicons.js?v=1" defer></script>
 </head>
 <body>
-<div class="top"><b>🚀 HWL Learning</b><div class="sp"></div><a id="backLink" href="https://play.civilinitiatives.org/">← <span class="long">back to </span>Games</a></div>
+<div class="top"><b><svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8c3.2 2.4 4.6 6 4 10.2H8c-.6-4.2.8-7.8 4-10.2z"/><circle cx="12" cy="8.5" r="1.6"/><path d="M8 13l-2.8 3.4 3.3-.6M16 13l2.8 3.4-3.3-.6M10.4 16.5l1.6 4 1.6-4"/></svg> HWL Learning</b><div class="sp"></div><a id="backLink" href="https://play.civilinitiatives.org/">← <span class="long">back to </span>Games</a></div>
 <main>
   <h1>HWL Learning</h1>
   <p class="muted">Sign in with your Launchpad account to begin. Your progress syncs across all your devices.</p>
   <div class="today" id="today" hidden>
-    <div class="today-top"><b>🎯 Today</b><span id="todayTxt"></span></div>
+    <div class="today-top"><b><svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 20.5v-16M5.5 4.5h11l-2 4 2 4h-11"/></svg> Today</b><span id="todayTxt"></span></div>
     <div class="today-bar"><i id="todayFill"></i></div>
     <small id="todayMore"></small>
   </div>
-  <div class="mine"><a class="pill" href="homework.html">🎒 My homework</a><a class="pill" href="progress.html">📈 My progress</a><a class="pill" href="cards.html">🃏 Flash cards</a></div>
+  <div class="mine"><a class="pill" href="homework.html"><svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 8h13l-1 12.5h-11z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></svg> My homework</a><a class="pill" href="progress.html"><svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20.5h16M7 17v-5M11.5 17V7M16 17v-8"/></svg> My progress</a><a class="pill" href="cards.html"><svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5h8l4 4v13H6z"/><path d="M14 3.5v4h4M9 12h6M9 15.5h6"/></svg> Flash cards</a></div>
   <div class="grid" id="list"></div>
 </main>
 <footer>
@@ -64,21 +65,21 @@ footer a{color:inherit}
 </footer>
 <script>
 var GAMES = [
-  { icon:"🧠", bg:"linear-gradient(135deg,#1f6fde,#06b6d4)", name:"Brainstorm Maths", url:"maths.html",
+  { icon:"🧠", bg:"linear-gradient(135deg,#3D4FC0,#3D4FC0)", name:"Brainstorm Maths", url:"maths.html",
     says:"Weekly maths homework that's different every time, with the working for every answer, notebook checks and times tables: 60-second rounds and a grid of every fact.", tags:["Maths","Homework","Times tables"] },
-  { icon:"📚", bg:"linear-gradient(135deg,#7c3aed,#db2777)", name:"XP Reader", url:"reader.html",
+  { icon:"📚", bg:"linear-gradient(135deg,#BE69B6,#BE69B6)", name:"XP Reader", url:"reader.html",
     says:"Read original stories and articles a section at a time, answer questions, and earn reading XP.", tags:["English","Homework","New"] },
-  { icon:"🧪", bg:"linear-gradient(135deg,#0f9d58,#14b8a6)", name:"Chemically Scientific", url:"science.html",
+  { icon:"🧪", bg:"linear-gradient(135deg,#278569,#278569)", name:"Chemically Scientific", url:"science.html",
     says:"Biology, chemistry and physics quizzes with the reason behind every answer.", tags:["Science","Homework","New"] },
-  { icon:"🛂", bg:"linear-gradient(135deg,#ea580c,#e11d48)", name:"Word Passport", url:"languages.html",
+  { icon:"🛂", bg:"linear-gradient(135deg,#DD8F19,#DD8F19)", name:"Word Passport", url:"languages.html",
     says:"French, Spanish and German: learn words, hear them, spell them and build sentences.", tags:["Languages","Homework","New"] },
-  { icon:"🐉", bg:"linear-gradient(135deg,#059669,#0ea5e9)", name:"Word Dragons", url:"dragons.html",
+  { icon:"🐉", bg:"linear-gradient(135deg,#217A60,#217A60)", name:"Word Dragons", url:"dragons.html",
     says:"Hatch and grow dragons by doing English. Keep them healthy, then battle someone by email.", tags:["English"] },
-  { icon:"⚔️", bg:"linear-gradient(135deg,#b45309,#7c2d12)", name:"Battle Stories", url:"history.html",
+  { icon:"⚔️", bg:"linear-gradient(135deg,#AA6E13,#AA6E13)", name:"Battle Stories", url:"history.html",
     says:"Watch a battle re-enacted, then explain why it happened. Six episodes, from Hastings in 1066 to the Battle of Britain in 1940.", tags:["History","2 new episodes"] },
-  { icon:"🧭", bg:"linear-gradient(135deg,#0e7490,#0f766e)", name:"Map Quest", url:"geo.html",
+  { icon:"🧭", bg:"linear-gradient(135deg,#253079,#253079)", name:"Map Quest", url:"geo.html",
     says:"Capitals, the UK, continents, oceans and the compass. Practises what you're weakest at.", tags:["Geography"] },
-  { icon:"🏎️", bg:"linear-gradient(135deg,#1e1b4b,#f97316)", name:"Gate Run", url:"https://gaterun.civilinitiatives.org/",
+  { icon:"🏎️", bg:"linear-gradient(135deg,#1D2349,#1D2349)", name:"Gate Run", url:"https://gaterun.civilinitiatives.org/",
     says:"Drive at 50mph and steer through the gate with the right answer. Maths and English.", tags:["Maths","English"] }
 ];
 /* today's goal and best streak, from HWL Learning (kept on this device) */

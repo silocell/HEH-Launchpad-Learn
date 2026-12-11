@@ -91,10 +91,10 @@
   /* ---------- the family: one hat over all the homework apps ---------- */
   Kit.APPS = [
     { id: "hub", name: "My homework", icon: "🎒", url: "https://learn.civilinitiatives.org/homework.html" },
-    { id: "maths", name: "Brainstorm Maths", icon: "🧠", url: "https://maths.civilinitiatives.org/", colour: "#1f6fde" },
-    { id: "reader", name: "XP Reader", icon: "📚", url: "https://reader.civilinitiatives.org/", colour: "#7c3aed" },
-    { id: "science", name: "Chemically Scientific", icon: "🧪", url: "https://science.civilinitiatives.org/", colour: "#0f9d58" },
-    { id: "languages", name: "Word Passport", icon: "🛂", url: "https://languages.civilinitiatives.org/", colour: "#ea580c" }
+    { id: "maths", name: "Brainstorm Maths", icon: "🧠", url: "https://maths.civilinitiatives.org/", colour: "#3D4FC0" },
+    { id: "reader", name: "XP Reader", icon: "📚", url: "https://reader.civilinitiatives.org/", colour: "#BE69B6" },
+    { id: "science", name: "Chemically Scientific", icon: "🧪", url: "https://science.civilinitiatives.org/", colour: "#278569" },
+    { id: "languages", name: "Word Passport", icon: "🛂", url: "https://languages.civilinitiatives.org/", colour: "#DD8F19" }
   ];
   Kit.switcher = function (current) {
     var brand = document.querySelector(".k-top .k-brand"); if (!brand) return;
@@ -121,8 +121,8 @@
   Kit.start = function (app) {
     Kit.app = app;
     var main = document.getElementById("main");
-    document.documentElement.style.setProperty("--ac", app.colour || "#1f6fde");
-    document.documentElement.style.setProperty("--ac2", app.colour2 || "#0ea5e9");
+    document.documentElement.style.setProperty("--ac", app.colour || "#3D4FC0");
+    document.documentElement.style.setProperty("--ac2", app.colour2 || "#3749C0");
     var W = weekInfo();
     var S = null;            // saved progress for this app (and variant)
     var xpEl = document.getElementById("kXp");

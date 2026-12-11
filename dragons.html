@@ -14,18 +14,18 @@ if (/^\/HEH-(Homework|Launchpad)-Lab(\/|$)/i.test(location.pathname)) document.d
 <style>
 /* Word Dragons: grow dragons by doing English; battle by answering the
    same questions faster. Players only ever see each other's dragon. */
-:root{ --bg:#effaf4; --card:#fff; --ink:#122019; --soft:#58706a; --rule:#d7ebe1; --bar:#0b2a1d; --a1:#059669; --a2:#0ea5e9; --good:#16a34a; --bad:#dc2626; }
-@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --bg:#0a1611; --card:#11211a; --ink:#e3f2ea; --soft:#9cb8ad; --rule:#20372c; --bar:#04100b; --good:#4ade80; --bad:#f87171; } }
-:root[data-theme="dark"]{ --bg:#0a1611; --card:#11211a; --ink:#e3f2ea; --soft:#9cb8ad; --rule:#20372c; --bar:#04100b; --good:#4ade80; --bad:#f87171; }
+:root{ --bg:#FAF6EF; --card:#FDFCF9; --ink:#0F241D; --soft:#7B4D76; --rule:#D3EFE7; --bar:#0F261F; --a1:#29725C; --a2:#4352B4; --good:#32876D; --bad:#D14631; }
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --bg:#091713; --card:#0F241D; --ink:#E1F4EE; --soft:#88CCB8; --rule:#1A3E33; --bar:#170F16; --good:#64C4A7; --bad:#E59184; } }
+:root[data-theme="dark"]{ --bg:#091713; --card:#0F241D; --ink:#E1F4EE; --soft:#88CCB8; --rule:#1A3E33; --bar:#170F16; --good:#64C4A7; --bad:#E59184; }
 *{box-sizing:border-box} [hidden]{display:none!important} html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
 button{font:inherit;cursor:pointer} button:disabled{cursor:default;opacity:.5}
-.labbar{display:none;background:#7c3aed;color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-align:center;padding:5px 12px;text-transform:uppercase}
-.labbar a{color:#fff;text-transform:none;letter-spacing:0;margin-left:10px} html.lab .labbar{display:block}
-.top{background:var(--bar);color:#fff;display:flex;align-items:center;gap:12px;padding:10px 18px;position:sticky;top:0;z-index:5}
+.labbar{display:none;background:#B077AB;color:#FDFCF9;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-align:center;padding:5px 12px;text-transform:uppercase}
+.labbar a{color:#FDFCF9;text-transform:none;letter-spacing:0;margin-left:10px} html.lab .labbar{display:block}
+.top{background:var(--bar);color:#FDFCF9;display:flex;align-items:center;gap:12px;padding:10px 18px;position:sticky;top:0;z-index:5}
 .brand{font-weight:800;font-size:1.15rem;white-space:nowrap} .top .sp{flex:1}
 .chip{background:rgba(255,255,255,.12);border-radius:999px;padding:5px 12px;font-weight:700;white-space:nowrap;font-size:.9rem}
-.top a{color:#b9d6c9;font-size:.85rem;text-decoration:none}
+.top a{color:#B0DED0;font-size:.85rem;text-decoration:none}
 @media (max-width:520px){ .top a:not(.xbtn){display:none} .top{gap:8px;padding:10px 12px} .chip{font-size:.8rem;padding:4px 10px} }
 nav.tabs{display:flex;gap:6px;max-width:980px;margin:16px auto 0;padding:0 16px}
 nav.tabs button{border:0;background:transparent;color:var(--soft);font-weight:700;padding:8px 14px;border-radius:999px}
@@ -34,14 +34,14 @@ main{max-width:980px;margin:0 auto;padding:16px 16px 60px}
 .card{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:18px}
 h2{font-size:.9rem;margin:0 0 10px;text-transform:uppercase;letter-spacing:.06em;color:var(--soft)}
 .muted{color:var(--soft)}
-.btn{border:0;border-radius:12px;padding:11px 20px;font-weight:800;color:#fff;background:linear-gradient(90deg,var(--a1),var(--a2))}
+.btn{border:0;border-radius:12px;padding:11px 20px;font-weight:800;color:#FDFCF9;background:linear-gradient(90deg,var(--a1),var(--a2))}
 .ghost{border:1px solid var(--rule);background:transparent;color:var(--ink);border-radius:12px;padding:9px 14px;font-weight:600}
 .nest{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
 .dragon{text-align:center;position:relative}
 .dragon svg{width:100%;max-width:200px;height:auto}
 .dragon .nm{font-size:1.2rem;font-weight:800}
-.el{display:inline-block;font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:2px 8px;border-radius:999px;color:#fff}
-.el-fire{background:#ea580c}.el-stone{background:#78716c}.el-storm{background:#6366f1}.el-ice{background:#0891b2}
+.el{display:inline-block;font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:2px 8px;border-radius:999px;color:#FDFCF9}
+.el-fire{background:#DD8F19}.el-stone{background:#8C5887}.el-storm{background:#848ED0}.el-ice{background:#323E88}
 .meter{height:9px;border-radius:999px;background:var(--rule);overflow:hidden;margin:4px 0 2px}
 .meter>span{display:block;height:100%;border-radius:999px}
 .lbl{display:flex;justify-content:space-between;font-size:.74rem;color:var(--soft)}
@@ -73,13 +73,13 @@ input[type=email],select{font:inherit;padding:10px 12px;border:1px solid var(--r
 @keyframes bob{50%{transform:translateY(-4px)}} .dragon svg .body{animation:bob 2.4s ease-in-out infinite}
 @keyframes wob{25%{transform:rotate(-4deg)}75%{transform:rotate(4deg)}} .dragon svg .egg{transform-origin:60px 80px;animation:wob 2s ease-in-out infinite}
 @media (prefers-reduced-motion: reduce){ .dragon svg .body,.dragon svg .egg{animation:none} }
-.xbtn{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;
+.xbtn{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.14);color:#FDFCF9;
   font:700 22px/1 system-ui,sans-serif;text-decoration:none;border:2px solid rgba(255,255,255,.35);flex:none;margin-left:6px}
 .xbtn:hover{background:rgba(255,255,255,.26)}
-.xbtn:focus-visible{outline:3px solid #fde68a;outline-offset:2px}
+.xbtn:focus-visible{outline:3px solid #F3CD94;outline-offset:2px}
 
 /* ---------- 2026-11 look: habitats, compact cards, stats strip ---------- */
-.hero2{position:relative;overflow:hidden;border-radius:20px;padding:18px 18px 16px;margin-bottom:14px;color:#fff;background:linear-gradient(120deg,#047857,#0ea5e9 70%,#6366f1)}
+.hero2{position:relative;overflow:hidden;border-radius:20px;padding:18px 18px 16px;margin-bottom:14px;color:#FDFCF9;background:linear-gradient(120deg,#215B4A,#4352B4 70%,#848ED0)}
 .hero2 h1{margin:0;font-size:1.5rem;font-weight:900}.hero2 p{margin:4px 0 0;opacity:.92;max-width:34rem}
 .hero2 .big{position:absolute;right:10px;bottom:-18px;font-size:92px;opacity:.2;pointer-events:none}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:14px}
@@ -90,10 +90,10 @@ input[type=email],select{font:inherit;padding:10px 12px;border:1px solid var(--r
 .hab{position:relative;display:grid;place-items:end center;padding:8px 6px 4px;min-height:132px}
 .hab svg{width:112px;height:auto;position:relative}
 .hab::after{content:"";position:absolute;left:8%;right:8%;bottom:10px;height:12px;border-radius:50%;background:rgba(0,0,0,.18)}
-.hab-fire{background:radial-gradient(circle at 70% 20%,#fde68a,transparent 40%),linear-gradient(#fb923c,#b91c1c)}
-.hab-stone{background:radial-gradient(circle at 70% 20%,#f5f5f4,transparent 40%),linear-gradient(#a8a29e,#44403c)}
-.hab-storm{background:radial-gradient(circle at 70% 20%,#e0e7ff,transparent 40%),linear-gradient(#818cf8,#312e81)}
-.hab-ice{background:radial-gradient(circle at 70% 20%,#fff,transparent 40%),linear-gradient(#67e8f9,#0e7490)}
+.hab-fire{background:radial-gradient(circle at 70% 20%,#F3CD94,transparent 40%),linear-gradient(#EBAB4C,#AF3926)}
+.hab-stone{background:radial-gradient(circle at 70% 20%,#FAF6EF,transparent 40%),linear-gradient(#E1AF65,#282F58)}
+.hab-storm{background:radial-gradient(circle at 70% 20%,#E8EAF7,transparent 40%),linear-gradient(#9EA6DB,#333D7C)}
+.hab-ice{background:radial-gradient(circle at 70% 20%,#FDFCF9,transparent 40%),linear-gradient(#8C95D4,#2B3573)}
 .dinfo{padding:12px 14px;min-width:0}
 .dinfo .nm{font-size:1.15rem;font-weight:900;margin-bottom:2px;overflow-wrap:anywhere}
 .dinfo .sub{font-size:.82rem;color:var(--soft);margin-bottom:6px}
@@ -112,10 +112,11 @@ input.codein{font:800 1.2rem ui-monospace,Menlo,Consolas,monospace;letter-spacin
 <script src="learn.js?b=20261114a"></script>
 <script src="https://civilinitiatives.org/games-gate.js?b=20261027h"></script>
 <link rel="stylesheet" href="https://civilinitiatives.org/glass.css?b=20261102a">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap"><link rel="stylesheet" href="https://chausima.com/type.css?v=1"><script src="https://chausima.com/skicons.js?v=1" defer></script>
 </head>
 <body>
 <div class="labbar">Lab — things here are being tried out and may break <a href="https://civilinitiatives.org/">back to the Launchpad</a></div>
-<div class="top"><div class="brand">🐉 Word Dragons</div><div class="sp"></div><span class="chip" id="rec">–</span><a class="xbtn" href="https://civilinitiatives.org/" title="Back to the Launchpad" aria-label="Close and go back to the Launchpad">✕</a></div>
+<div class="top"><div class="brand"><svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21a6 6 0 0 0 6-6c0-4-3-6-3.5-9.5C12 7 10.5 9.5 10.8 12 9.5 11 9 9.8 9 8.5 7 10 6 12.5 6 15a6 6 0 0 0 6 6z"/></svg> Word Dragons</div><div class="sp"></div><span class="chip" id="rec">–</span><a class="xbtn" href="https://civilinitiatives.org/" title="Back to the Launchpad" aria-label="Close and go back to the Launchpad"><svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a></div>
 <nav class="tabs" id="tabs" hidden>
   <button data-tab="nest" aria-selected="true">Nest</button>
   <button data-tab="battles" aria-selected="false">Battles</button>
@@ -142,7 +143,7 @@ try { sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY, { auth:{ per
              storage:(window.HEHAuth && window.HEHAuth.storage) || undefined } }); } catch (e) {}
 if (window.HEHLearn && sb) HEHLearn.use(sb);
 var main = document.getElementById("main"), S = null, tab = "nest";
-var COL = { fire:["#f97316","#fed7aa","#b91c1c"], stone:["#78716c","#e7e5e4","#44403c"], storm:["#6366f1","#c7d2fe","#3730a3"], ice:["#22d3ee","#e0f7fa","#0e7490"] };
+var COL = { fire:["#E79B28","#F6DBB2","#B13724"], stone:["#665490","#F3E9D8","#392F51"], storm:["#7C88D8","#D5D9F0","#3A4699"], ice:["#4758C9","#E5E7F5","#253079"] };
 var autoLesson = false;
 var SKILL = { fire:"Spelling", stone:"Grammar", storm:"Vocabulary", ice:"Punctuation" };
 
@@ -184,9 +185,9 @@ function art(d){
     if (d.stage === "Elder") g += '<path d="M78 46 C76 54 80 58 84 56" fill="none" stroke="' + c[1] + '" stroke-width="3"/>';
     g += sleepy ? '<path d="M84 34 q4 3 8 0" stroke="#111" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="104" y="18" font-size="12" font-weight="800" fill="' + c[2] + '">z</text>'
                 : '<circle cx="90" cy="33" r="5" fill="#fff"/><circle cx="91.5" cy="33" r="2.6" fill="#111"/>';
-    if (d.element === "fire" && !sleepy) g += '<path d="M108 42 q8 -2 10 4 q-6 -1 -6 3 q-4 -4 -4 -7Z" fill="#facc15"/>';
+    if (d.element === "fire" && !sleepy) g += '<path d="M108 42 q8 -2 10 4 q-6 -1 -6 3 q-4 -4 -4 -7Z" fill="#E79B28"/>';
     if (d.element === "ice") g += '<path d="M30 60 l4 0 M32 58 l0 4" stroke="#fff" stroke-width="1.5"/>';
-    if (d.element === "storm" && !sleepy) g += '<path d="M24 20 l-4 8 h5 l-3 8 8 -11 h-5 l3 -5Z" fill="#facc15"/>';
+    if (d.element === "storm" && !sleepy) g += '<path d="M24 20 l-4 8 h5 l-3 8 8 -11 h-5 l3 -5Z" fill="#E79B28"/>';
     g += '</g>';
   }
   svg.innerHTML = g; return svg;
@@ -220,12 +221,12 @@ function drawNest(){
     var sub = h("div", "sub"); sub.appendChild(h("span", "el el-" + d.element, SKILL[d.element])); sub.appendChild(document.createTextNode("  " + d.stage + (d.stage === "Egg" ? "" : " · level " + d.level))); info.appendChild(sub);
     if (d.stage === "Egg") {
       var l = h("div", "lbl"); l.appendChild(h("span", null, "Hatching")); l.appendChild(h("span", null, d.hatch + " / 5")); info.appendChild(l);
-      info.appendChild(bar(d.hatch, 5, "#f59e0b"));
+      info.appendChild(bar(d.hatch, 5, "#E6941A"));
     } else {
       var l1 = h("div", "lbl"); l1.appendChild(h("span", null, "XP")); l1.appendChild(h("span", null, (d.xp - d.prev) + " / " + (d.next - d.prev))); info.appendChild(l1);
-      info.appendChild(bar(d.xp - d.prev, d.next - d.prev, "linear-gradient(90deg,#059669,#0ea5e9)"));
+      info.appendChild(bar(d.xp - d.prev, d.next - d.prev, "linear-gradient(90deg,#217A60,#217A60)"));
       var l2 = h("div", "lbl"); l2.appendChild(h("span", null, d.health < 20 ? "😴 Sleepy" : d.health < 50 ? "😋 Hungry" : "💚 Healthy")); l2.appendChild(h("span", null, d.health + "%")); info.appendChild(l2);
-      info.appendChild(bar(d.health, 100, d.health < 20 ? "#dc2626" : d.health < 50 ? "#f59e0b" : "#16a34a"));
+      info.appendChild(bar(d.health, 100, d.health < 20 ? "#D4442E" : d.health < 50 ? "#E6941A" : "#2C8D70"));
     }
     var row = h("div", "row");
     var t = h("button", "btn", d.stage === "Egg" ? "🔥 Warm it" : "📖 Train"); t.onclick = function(){ lesson(d); };
@@ -248,7 +249,7 @@ function drawNest(){
   } else if (S.nextEggAt && S.dragons.length < 4) {
     var n = h("div", "card"); n.appendChild(h("div", "nm", "🥚 Next egg"));
     n.appendChild(h("p", "muted", "At " + S.nextEggAt + " right answers - you're on " + S.total + "."));
-    n.appendChild(bar(S.total, S.nextEggAt, "#f59e0b")); nest.appendChild(n);
+    n.appendChild(bar(S.total, S.nextEggAt, "#E6941A")); nest.appendChild(n);
   }
   main.appendChild(nest);
   main.appendChild(h("p", "muted", "Dragons get hungry if you skip days, and sleepy below 20% - a lesson wakes them up. They never die."));
@@ -319,7 +320,7 @@ function hatchedOptions(sel){
 }
 function drawBattles(){
   main.textContent = "";
-  var hero = h("div", "hero2"); hero.style.background = "linear-gradient(120deg,#b91c1c,#ea580c 55%,#f59e0b)";
+  var hero = h("div", "hero2"); hero.style.background = "linear-gradient(120deg,#B13724,#DD8F19 55%,#E6941A)";
   hero.appendChild(h("h1", null, "⚔️ Battles")); hero.appendChild(h("p", null, "Both dragons get the same 8 English questions. Most right wins; on a tie, the faster one wins. Nobody ever sees your name - only your dragon."));
   hero.appendChild(h("div", "big", "⚔️")); main.appendChild(hero);
   var grid = h("div", "grid2"), make = h("div", "bcards"), list = h("div", "card");

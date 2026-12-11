@@ -15,22 +15,22 @@ if (/^lab\./i.test(location.hostname) || /^\/HEH-(Homework|Launchpad)-Lab(\/|$)/
 /* Flash cards. Nobody writes these: a wrong answer in any HWL Learning game
    makes one. Leitner boxes - right moves a card up a box and it comes
    back later; wrong sends it to box 1. */
-:root{ --bg:#f5f3ff; --card:#fff; --ink:#1e1b3a; --soft:#625f86; --rule:#e4e0f7; --bar:#1e1b4b; --a1:#6d28d9; --a2:#4f46e5; --good:#15803d; --bad:#b91c1c; }
-@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --bg:#0f0d1f; --card:#18152d; --ink:#ebe8fb; --soft:#a4a0c8; --rule:#2a2648; --bar:#0a0816; --good:#4ade80; --bad:#f87171; } }
-:root[data-theme="dark"]{ --bg:#0f0d1f; --card:#18152d; --ink:#ebe8fb; --soft:#a4a0c8; --rule:#2a2648; --bar:#0a0816; --good:#4ade80; --bad:#f87171; }
+:root{ --bg:#FCFAF6; --card:#FDFCF9; --ink:#191E3C; --soft:#4551A0; --rule:#E2E5F5; --bar:#1E2348; --a1:#A1609B; --a2:#6773C4; --good:#296C58; --bad:#AF3926; }
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --bg:#0D0F1F; --card:#14172E; --ink:#EBEDF8; --soft:#969ED2; --rule:#21274D; --bar:#170F16; --good:#64C4A7; --bad:#E59184; } }
+:root[data-theme="dark"]{ --bg:#0D0F1F; --card:#14172E; --ink:#EBEDF8; --soft:#969ED2; --rule:#21274D; --bar:#170F16; --good:#64C4A7; --bad:#E59184; }
 *{box-sizing:border-box} [hidden]{display:none!important} html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
 button{font:600 15px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;cursor:pointer}
-.labbar{display:none;background:#7c3aed;color:#fff;font:700 .72rem system-ui,sans-serif;letter-spacing:.06em;text-align:center;padding:5px 12px;text-transform:uppercase}
+.labbar{display:none;background:#B077AB;color:#FDFCF9;font:700 .72rem system-ui,sans-serif;letter-spacing:.06em;text-align:center;padding:5px 12px;text-transform:uppercase}
 html.lab .labbar{display:block}
-.top{background:var(--bar);color:#e0e7ff;display:flex;align-items:center;gap:12px;padding:10px 18px;white-space:nowrap}
-.brand{font-weight:800;font-size:1.1rem} .top .sp{flex:1} .top a{color:#c7d2fe;font-size:.85rem;text-decoration:none}
+.top{background:var(--bar);color:#E8EAF7;display:flex;align-items:center;gap:12px;padding:10px 18px;white-space:nowrap}
+.brand{font-weight:800;font-size:1.1rem} .top .sp{flex:1} .top a{color:#D5D9F0;font-size:.85rem;text-decoration:none}
 main{max-width:720px;margin:0 auto;padding:18px 16px 60px}
 .panel{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:20px}
 .muted{color:var(--soft)} h1{margin:0 0 6px;font-size:1.5rem}
 .chips{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
 .chip{border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:.88rem}
-.chip[aria-pressed="true"]{background:var(--a1);border-color:var(--a1);color:#fff}
+.chip[aria-pressed="true"]{background:var(--a1);border-color:var(--a1);color:#FDFCF9}
 .boxes{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:10px 0 16px}
 .boxes div{border:1px solid var(--rule);border-radius:10px;padding:8px 4px;text-align:center;font-size:.78rem;color:var(--soft)}
 .boxes b{display:block;font-size:1.25rem;color:var(--ink)}
@@ -42,9 +42,9 @@ main{max-width:720px;margin:0 auto;padding:18px 16px 60px}
 .note{font-size:.92rem;color:var(--soft);max-width:34rem}
 .meta{font:700 .72rem system-ui;letter-spacing:.07em;text-transform:uppercase;color:var(--soft)}
 .acts{display:flex;gap:10px;justify-content:center;margin-top:14px;flex-wrap:wrap}
-.btn{border:0;border-radius:12px;padding:12px 22px;color:#fff;background:linear-gradient(90deg,var(--a1),var(--a2))}
-.ok{border:0;border-radius:12px;padding:12px 22px;color:#fff;background:var(--good)}
-.no{border:0;border-radius:12px;padding:12px 22px;color:#fff;background:var(--bad)}
+.btn{border:0;border-radius:12px;padding:12px 22px;color:#FDFCF9;background:linear-gradient(90deg,var(--a1),var(--a2))}
+.ok{border:0;border-radius:12px;padding:12px 22px;color:#FDFCF9;background:var(--good)}
+.no{border:0;border-radius:12px;padding:12px 22px;color:#FDFCF9;background:var(--bad)}
 .ghost{border:1px solid var(--rule);background:transparent;color:var(--ink);border-radius:12px;padding:10px 16px;text-decoration:none;display:inline-block}
 .empty{text-align:center;padding:30px 10px}
 .empty .big{font-size:2.6rem}
@@ -73,10 +73,11 @@ form.typed input{flex:1;min-width:0;font:inherit;font-size:1.15rem;padding:11px 
 <script src="geo-facts.js?b=20261027a"></script>
 <script src="related.js?b=20261027a"></script>
 <link rel="stylesheet" href="https://civilinitiatives.org/glass.css?b=20261102a">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap"><link rel="stylesheet" href="https://chausima.com/type.css?v=1"><script src="https://chausima.com/skicons.js?v=1" defer></script>
 </head>
 <body>
 <div class="labbar">Lab</div>
-<div class="top"><div class="brand">🃏 Flash Cards</div><div class="sp"></div><a href="progress.html">Progress</a><a href="./">Games</a></div>
+<div class="top"><div class="brand"><svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5h8l4 4v13H6z"/><path d="M14 3.5v4h4M9 12h6M9 15.5h6"/></svg> Flash Cards</div><div class="sp"></div><a href="progress.html">Progress</a><a href="./">Games</a></div>
 <main id="main"><p class="muted">Loading…</p></main>
 <script>
 (function(){

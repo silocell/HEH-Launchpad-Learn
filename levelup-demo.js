@@ -163,9 +163,9 @@
   function banner() {
     var b = document.createElement("div");
     b.setAttribute("role", "note");
-    b.style.cssText = "position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:8px 16px;background:#fff7c2;color:#3b2f00;border-bottom:1px solid #e8d34a;font:14px/1.4 system-ui,sans-serif";
+    b.style.cssText = "position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:8px 16px;background:#F3E4CE;color:#352206;border-bottom:1px solid #EBA947;font:14px/1.4 system-ui,sans-serif";
     b.innerHTML = '<span style="flex:1;min-width:220px"><b>Demo:</b> sample questions and pretend points, kept only until you close this tab. Nothing is saved or sent.</span>' +
-      '<a href="https://hw.chausima.com" style="color:#3b2f00;font-weight:700">Get the real Level Up</a>';
+      '<a href="https://hw.chausima.com" style="color:#352206;font-weight:700">Get the real Level Up</a>';
     document.body.insertBefore(b, document.body.firstChild);
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", banner); else banner();

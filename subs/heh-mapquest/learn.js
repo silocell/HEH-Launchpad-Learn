@@ -103,7 +103,7 @@
     t.setAttribute("role", "status");
     t.textContent = "🍀 Lucky! +🪙" + n + " Launchpad Pound" + (n === 1 ? "" : "s") + " - you have " + total + ".";
     t.style.cssText = "position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:99999;padding:12px 18px;border-radius:999px;" +
-      "background:linear-gradient(90deg,#d97706,#db2777);color:#fff;font:700 15px/1.2 system-ui,sans-serif;box-shadow:0 12px 30px -10px rgba(0,0,0,.5);" +
+      "background:linear-gradient(90deg,#C98116,#C98116);color:#FDFCF9;font:700 15px/1.2 system-ui,sans-serif;box-shadow:0 12px 30px -10px rgba(0,0,0,.5);" +
       "pointer-events:none;transition:opacity .4s";
     document.body.appendChild(t);
     setTimeout(function () { t.style.opacity = "0"; }, 3200);
@@ -300,11 +300,11 @@
     if (!toastEl) {
       toastEl = document.createElement("div"); toastEl.setAttribute("role", "status");
       toastEl.style.cssText = "position:fixed;left:50%;top:calc(62px + env(safe-area-inset-top));z-index:99998;transform:translate(-50%,-12px);opacity:0;" +
-        "padding:10px 18px;border-radius:999px;color:#fff;font:800 15px/1.2 system-ui,sans-serif;box-shadow:0 12px 30px -10px rgba(0,0,0,.45);" +
+        "padding:10px 18px;border-radius:999px;color:#FDFCF9;font:800 15px/1.2 system-ui,sans-serif;box-shadow:0 12px 30px -10px rgba(0,0,0,.45);" +
         "pointer-events:none;transition:opacity .25s,transform .35s cubic-bezier(.2,.9,.3,1.3);white-space:nowrap;max-width:calc(100vw - 24px);overflow:hidden;text-overflow:ellipsis";
       document.body.appendChild(toastEl);
     }
-    toastEl.textContent = txt; toastEl.style.background = bg || "linear-gradient(90deg,#f97316,#db2777)";
+    toastEl.textContent = txt; toastEl.style.background = bg || "linear-gradient(90deg,#E79B28,#E79B28)";
     toastEl.style.opacity = "1"; toastEl.style.transform = "translate(-50%,0)";
     clearTimeout(toastT); toastT = setTimeout(function () { toastEl.style.opacity = "0"; toastEl.style.transform = "translate(-50%,-12px)"; }, 2200);
   }
@@ -315,7 +315,7 @@
     var c = document.createElement("canvas"), x = c.getContext("2d"), dpr = Math.min(2, devicePixelRatio || 1);
     c.style.cssText = "position:fixed;inset:0;width:100%;height:100%;z-index:99997;pointer-events:none";
     c.width = innerWidth * dpr; c.height = innerHeight * dpr; document.body.appendChild(c); x.scale(dpr, dpr);
-    var COL = ["#f59e0b", "#ec4899", "#8b5cf6", "#06b6d4", "#22c55e", "#ef4444", "#facc15"], P = [];
+    var COL = ["#E6941A", "#C272BA", "#CD85C6", "#2E3FAC", "#38AF8B", "#E06653", "#E79B28"], P = [];
     for (var i = 0; i < (n || 120); i++) P.push({ x: innerWidth * (.2 + Math.random() * .6), y: innerHeight * .35, vx: (Math.random() - .5) * 13, vy: -Math.random() * 13 - 4,
       w: 6 + Math.random() * 6, h: 4 + Math.random() * 4, r: Math.random() * 6, vr: (Math.random() - .5) * .4, c: COL[i % COL.length] });
     var t0 = performance.now();
@@ -340,14 +340,14 @@
       streak++;
       if (streak > (+ls("hl.learn.beststreak") || 0)) ls("hl.learn.beststreak", String(streak));
       var n = dayCount() + 1; setDay(n);
-      if (n === GOAL) { SFX.goal(); toast("🎯 Daily goal done: " + GOAL + " right answers today!", "linear-gradient(90deg,#16a34a,#0891b2)"); confetti(160); buzz([30, 40, 30]); return; }
+      if (n === GOAL) { SFX.goal(); toast("🎯 Daily goal done: " + GOAL + " right answers today!", "linear-gradient(90deg,#2C8D70,#2C8D70)"); confetti(160); buzz([30, 40, 30]); return; }
       if (STREAKS[streak] || (streak > 30 && streak % 10 === 0)) {
         SFX.streak(); toast(STREAKS[streak] || "🚀 " + streak + " in a row!");
         if (streak >= 5) confetti(streak >= 10 ? 140 : 70);
         buzz(20);
       } else SFX.right(streak);
     } else {
-      if (streak >= 3) toast("Streak ended at " + streak + " - you'll get the next one", "linear-gradient(90deg,#475569,#334155)");
+      if (streak >= 3) toast("Streak ended at " + streak + " - you'll get the next one", "linear-gradient(90deg,#394277,#394277)");
       streak = 0; SFX.wrong(); buzz(40);
     }
   }
@@ -356,7 +356,7 @@
     if (!list.length) return;
     var n = dayCount(), before = n; n += right; setDay(n);
     if (right === list.length && right >= 5) { SFX.perfect(); toast("🌟 Perfect round - all " + right + " right!"); confetti(160); }
-    else if (before < GOAL && n >= GOAL) { SFX.goal(); toast("🎯 Daily goal done: " + GOAL + " right answers today!", "linear-gradient(90deg,#16a34a,#0891b2)"); confetti(140); }
+    else if (before < GOAL && n >= GOAL) { SFX.goal(); toast("🎯 Daily goal done: " + GOAL + " right answers today!", "linear-gradient(90deg,#2C8D70,#2C8D70)"); confetti(140); }
   }
 
   var rec = HEHLearn.record;

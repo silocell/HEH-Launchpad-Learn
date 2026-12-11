@@ -12,18 +12,18 @@ try{ var m = document.cookie.match(/(?:^|; )hl_theme=(dark|light|system)/), t = 
 if (/^lab\./i.test(location.hostname) || /^\/HEH-(Homework|Launchpad)-Lab(\/|$)/i.test(location.pathname)) document.documentElement.classList.add("lab");
 </script>
 <style>
-:root{ --bg:#f3f5fb; --card:#fff; --ink:#151a2d; --soft:#5b6380; --rule:#e2e6f2; --bar:#141a33; --a1:#4f46e5;
-  --m1:#dc2626; --m2:#f59e0b; --m3:#84cc16; --m4:#16a34a; }
-@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --bg:#0e1120; --card:#171b2e; --ink:#e7eaf6; --soft:#9aa3c2; --rule:#272d47; --bar:#0a0d1a; --a1:#818cf8;
-  --m1:#f87171; --m2:#fbbf24; --m3:#a3e635; --m4:#4ade80; } }
-:root[data-theme="dark"]{ --bg:#0e1120; --card:#171b2e; --ink:#e7eaf6; --soft:#9aa3c2; --rule:#272d47; --bar:#0a0d1a; --a1:#818cf8;
-  --m1:#f87171; --m2:#fbbf24; --m3:#a3e635; --m4:#4ade80; }
+:root{ --bg:#FBF8F3; --card:#FDFCF9; --ink:#14172E; --soft:#424E99; --rule:#E0E3F4; --bar:#151932; --a1:#6773C4;
+  --m1:#D14631; --m2:#E6941A; --m3:#3DA586; --m4:#32876D; }
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --bg:#0E1020; --card:#141831; --ink:#E7E9F6; --soft:#8E96CE; --rule:#21274D; --bar:#0A0C1A; --a1:#9EA6DB;
+  --m1:#E59184; --m2:#E9A136; --m3:#59C2A2; --m4:#64C4A7; } }
+:root[data-theme="dark"]{ --bg:#0E1020; --card:#141831; --ink:#E7E9F6; --soft:#8E96CE; --rule:#21274D; --bar:#0A0C1A; --a1:#9EA6DB;
+  --m1:#E59184; --m2:#E9A136; --m3:#59C2A2; --m4:#64C4A7; }
 *{box-sizing:border-box} [hidden]{display:none!important} html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
-.labbar{display:none;background:#7c3aed;color:#fff;font:700 .72rem system-ui,sans-serif;letter-spacing:.06em;text-align:center;padding:5px 12px;text-transform:uppercase}
+.labbar{display:none;background:#B077AB;color:#FDFCF9;font:700 .72rem system-ui,sans-serif;letter-spacing:.06em;text-align:center;padding:5px 12px;text-transform:uppercase}
 html.lab .labbar{display:block}
-.top{background:var(--bar);color:#fff;display:flex;align-items:center;gap:14px;padding:12px 18px;white-space:nowrap}
-.top b{font-size:1.1rem} .top .sp{flex:1} .top a{color:#c7cbe0;font-size:.85rem;text-decoration:none} .top a:hover{color:#fff}
+.top{background:var(--bar);color:#FDFCF9;display:flex;align-items:center;gap:14px;padding:12px 18px;white-space:nowrap}
+.top b{font-size:1.1rem} .top .sp{flex:1} .top a{color:#C2C7E5;font-size:.85rem;text-decoration:none} .top a:hover{color:#FDFCF9}
 main{max-width:1000px;margin:0 auto;padding:20px 16px 60px}
 h1{margin:0 0 14px;font-size:1.6rem} h2{margin:0;font-size:1.15rem}
 .muted{color:var(--soft)}
@@ -34,7 +34,7 @@ h1{margin:0 0 14px;font-size:1.6rem} h2{margin:0;font-size:1.15rem}
 a.tile:hover{border-color:var(--a1)}
 .next{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--a1);border-radius:12px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
 .next .sp{flex:1}
-.btn{border:0;border-radius:10px;padding:9px 16px;color:#fff;background:var(--a1);text-decoration:none;font-weight:700;font-size:.92rem}
+.btn{border:0;border-radius:10px;padding:9px 16px;color:#FDFCF9;background:var(--a1);text-decoration:none;font-weight:700;font-size:.92rem}
 .subjects{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;align-items:start}
 .subj{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:16px}
 .subj header{display:flex;align-items:baseline;gap:10px;margin-bottom:10px}
@@ -58,10 +58,11 @@ details p{max-width:44rem}
 <script src="https://civilinitiatives.org/auth-store.js?b=20261026a"></script>
 <script src="learn.js?b=20261114a"></script>
 <link rel="stylesheet" href="https://civilinitiatives.org/glass.css?b=20261102a">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap"><link rel="stylesheet" href="https://chausima.com/type.css?v=1"><script src="https://chausima.com/skicons.js?v=1" defer></script>
 </head>
 <body>
 <div class="labbar">Lab</div>
-<div class="top"><b>📈 My Progress</b><div class="sp"></div><a href="cards.html">Cards</a><a href="./">Games</a></div>
+<div class="top"><b><svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20.5h16M7 17v-5M11.5 17V7M16 17v-8"/></svg> My Progress</b><div class="sp"></div><a href="cards.html">Cards</a><a href="./">Games</a></div>
 <main id="main"><p class="muted">Loading…</p></main>
 <script>
 (function(){
