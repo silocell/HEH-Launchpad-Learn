@@ -17,24 +17,24 @@ if (/^\/HEH-(Homework|Launchpad)-Lab(\/|$)/i.test(location.pathname)) document.d
 /* Battle Stories - history you watch, then explain.
    Episode 1: Hastings, 1066. Every fact here was checked by hand, not
    written by AI. Where historians disagree, the game says so. */
-:root{ --bg:#FAF4EC; --card:#FDFCF9; --ink:#332209; --soft:#A67224; --rule:#F1E0C6; --bar:#402A09; --a1:#AA6E13; --a2:#80520E; --good:#24715A; --bad:#B13724; }
+:root{ --bg:#F3F3F3; --card:#FBFBFB; --ink:#332209; --soft:#A67224; --rule:#F1E0C6; --bar:#402A09; --a1:#AA6E13; --a2:#80520E; --good:#24715A; --bad:#B13724; }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --bg:#1D1305; --card:#291B07; --ink:#F5E8D5; --soft:#E1B16A; --rule:#49310E; --bar:#110E18; --good:#5ECAAA; --bad:#EA8E7F; } }
 :root[data-theme="dark"]{ --bg:#1D1305; --card:#291B07; --ink:#F5E8D5; --soft:#E1B16A; --rule:#49310E; --bar:#110E18; --good:#5ECAAA; --bad:#EA8E7F; }
 *{box-sizing:border-box} [hidden]{display:none!important} html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.5 Georgia,"Times New Roman",serif;min-height:100vh}
 button{font:600 15px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;cursor:pointer}
-.labbar{display:none;background:#BE69B6;color:#FDFCF9;font:700 .72rem system-ui,sans-serif;letter-spacing:.06em;text-align:center;padding:5px 12px;text-transform:uppercase}
-.labbar a{color:#FDFCF9;text-transform:none;letter-spacing:0;margin-left:10px} html.lab .labbar{display:block}
+.labbar{display:none;background:#BE69B6;color:#FBFBFB;font:700 .72rem system-ui,sans-serif;letter-spacing:.06em;text-align:center;padding:5px 12px;text-transform:uppercase}
+.labbar a{color:#FBFBFB;text-transform:none;letter-spacing:0;margin-left:10px} html.lab .labbar{display:block}
 .top{background:var(--bar);color:#F3CD94;display:flex;align-items:center;gap:12px;padding:10px 18px;font-family:system-ui,sans-serif}
 .brand{font-weight:800;font-size:1.1rem} .top .sp{flex:1} .top a{color:#F2D4A6;font-size:.85rem;text-decoration:none}
 main{max-width:1000px;margin:0 auto;padding:16px 16px 60px}
 .stage{border-radius:16px;overflow:hidden;border:1px solid var(--rule);background:#201505}
 canvas{display:block;width:100%;aspect-ratio:16/9;height:auto}
-.caption{padding:14px 18px;background:#201505;color:#FDFCF9;font-size:1.05rem;min-height:5.5em}
+.caption{padding:14px 18px;background:#201505;color:#FBFBFB;font-size:1.05rem;min-height:5.5em}
 .caption b{display:block;font:800 .78rem system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#F3CD94;margin-bottom:4px}
 @media (max-width:640px){ .caption{font-size:.95rem} }
 .controls{display:flex;gap:8px;align-items:center;margin:12px 0;flex-wrap:wrap}
-.btn{border:0;border-radius:12px;padding:10px 18px;color:#FDFCF9;background:linear-gradient(90deg,var(--a1),var(--a2))}
+.btn{border:0;border-radius:12px;padding:10px 18px;color:#FBFBFB;background:linear-gradient(90deg,var(--a1),var(--a2))}
 .ghost{border:1px solid var(--rule);background:transparent;color:var(--ink);border-radius:12px;padding:9px 14px}
 .progress{flex:1;display:flex;gap:4px;min-width:160px}
 .progress i{flex:1;height:8px;border-radius:999px;background:var(--rule)}
@@ -60,24 +60,24 @@ canvas{display:block;width:100%;aspect-ratio:16/9;height:auto}
 .clipbtn:hover{background:rgba(253,230,138,.22)}
 .veil{position:fixed;inset:0;background:rgba(0,0,0,.75);display:grid;place-items:center;padding:16px;z-index:20}
 .vbox{background:#110E18;border-radius:16px;width:min(900px,100%);overflow:hidden}
-.vtop,.vfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px;color:#F7F0E5;font-family:system-ui,sans-serif;font-size:.85rem}
-.vtop .ghost{color:#F7F0E5;border-color:#3D3256}
+.vtop,.vfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px;color:#EDEDEF;font-family:system-ui,sans-serif;font-size:.85rem}
+.vtop .ghost{color:#EDEDEF;border-color:#3D3256}
 .vfoot a{color:#F3CD94}
 .vbox iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
-.xbtn{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.14);color:#FDFCF9;
+.xbtn{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.14);color:#FBFBFB;
   font:700 22px/1 system-ui,sans-serif;text-decoration:none;border:2px solid rgba(255,255,255,.35);flex:none;margin-left:6px}
 .xbtn:hover{background:rgba(255,255,255,.26)}
 .xbtn:focus-visible{outline:3px solid #F3CD94;outline-offset:2px}
 
 /* ---------- 2026-11 look ---------- */
-.hero2{position:relative;overflow:hidden;border-radius:20px;padding:22px 20px;margin-bottom:16px;color:#FDFCF9;background:linear-gradient(120deg,#80520E,#AA6E13 55%,#B97715)}
+.hero2{position:relative;overflow:hidden;border-radius:20px;padding:22px 20px;margin-bottom:16px;color:#FBFBFB;background:linear-gradient(120deg,#80520E,#AA6E13 55%,#B97715)}
 .hero2 h1{margin:4px 0 6px;font-size:clamp(1.5rem,5vw,2.2rem);line-height:1.15}.hero2 p{margin:0;max-width:36rem;opacity:.95}
 .hero2 .kicker{color:#F3CD94}.hero2 .big{position:absolute;right:12px;bottom:-22px;font-size:110px;opacity:.18;pointer-events:none}
 .hero2 .stats{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;font:700 .9rem system-ui,sans-serif}
 .episodes{grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr))}
 .ep{padding:0;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s}
 .ep:hover{transform:translateY(-2px)}
-.ep .art{height:96px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-size:44px;color:#FDFCF9;position:relative}
+.ep .art{height:96px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-size:44px;color:#FBFBFB;position:relative}
 .ep .art .yr{font:900 1.6rem Georgia,serif;opacity:.9}
 .ep .body{padding:12px 16px 14px}
 .ep .tag{position:absolute;top:8px;right:10px;font:800 .7rem system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;background:#E79B28;color:#412A07;border-radius:999px;padding:3px 9px}
@@ -91,7 +91,7 @@ canvas{display:block;width:100%;aspect-ratio:16/9;height:auto}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.0/dist/umd/supabase.js"></script>
 <script src="learn.js?b=20261114a"></script>
 <link rel="stylesheet" href="https://civilinitiatives.org/glass.css?b=20261102a">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap"><link rel="stylesheet" href="https://chausima.com/type.css?v=1"><script src="https://chausima.com/skicons.js?v=1" defer></script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"><link rel="stylesheet" href="https://chausima.com/type.css?v=2"><script src="https://chausima.com/skicons.js?v=1" defer></script>
 </head>
 <body>
 <div class="labbar">Lab — things here are being tried out and may break <a href="https://civilinitiatives.org/">back to the Launchpad</a></div>
@@ -849,7 +849,7 @@ function boMap(t, i){
   var k = mapKit({ lat0:50.4, lat1:54.4, lon0:-6.0, lon1:1.0 });
   k.town(51.51, -0.13, "London"); k.town(52.62, -1.40, "Bosworth", "#AA6E13", true);
   if (i === 0) {
-    k.crown(52.35, 0.2, "Edward V (aged 12)", "#C2AD89", seg(t, .5, 2) - seg(t, 4, 5.5));
+    k.crown(52.35, 0.2, "Edward V (aged 12)", "#A2A2A9", seg(t, .5, 2) - seg(t, 4, 5.5));
     k.crown(52.35, 0.2, "Richard III", "#80520E", seg(t, 4.5, 6));
     if (t > 6) k.note(51.2, -0.2, "The princes vanish in the Tower", seg(t, 6, 6.8));
   } else if (i === 1) {
@@ -1018,7 +1018,7 @@ function ship(u, night){
   g.save(); g.globalAlpha = u.a; g.translate(u.x, u.y); g.rotate(u.r || 0);
   var s = u.big ? 1.35 : 1;
   g.fillStyle = "#694510"; g.beginPath(); g.ellipse(0, 0, 16 * s, 6 * s, 0, 0, 7); g.fill();
-  g.fillStyle = u.side === "SP" ? "#F3CD94" : "#FDFBF7";
+  g.fillStyle = u.side === "SP" ? "#F3CD94" : "#FAFAFA";
   g.fillRect(-3 * s, -14 * s, 7 * s, 12 * s);
   if (u.side === "SP") { g.strokeStyle = "#B13724"; g.lineWidth = 2; g.beginPath(); g.moveTo(.5 * s, -12 * s); g.lineTo(.5 * s, -4 * s); g.moveTo(-2 * s, -8 * s); g.lineTo(3 * s, -8 * s); g.stroke(); }
   else { g.fillStyle = "#D4442E"; g.fillRect(-.5 * s, -14 * s, 2 * s, 12 * s); g.fillRect(-3 * s, -9 * s, 7 * s, 2 * s); }
@@ -1298,7 +1298,7 @@ function plane(u, t){
   if (u.a <= .02) return;
   g.save(); g.globalAlpha = u.a; g.translate(u.x, u.y); g.rotate(u.r || 0);
   var s = u.big ? 1.5 : 1, raf = u.side === "RAF";
-  g.fillStyle = raf ? "#2A6151" : "#AC9977";
+  g.fillStyle = raf ? "#2A6151" : "#8D8D96";
   g.beginPath(); g.ellipse(0, 0, 14 * s, 2.8 * s, 0, 0, 7); g.fill();                    /* body */
   g.beginPath(); g.ellipse(2 * s, 0, 3.4 * s, 13 * s, 0, 0, 7); g.fill();                /* wings */
   g.beginPath(); g.ellipse(-11 * s, 0, 2 * s, 5 * s, 0, 0, 7); g.fill();                 /* tail */
@@ -1332,10 +1332,10 @@ function bbDraw(t, kind){
       for (var c = 0; c < 4; c++) { var ct = 3 + j + c * .7; if (t > ct) { g.fillStyle = "#48300B"; g.beginPath(); g.arc(a[0] - 40 + c * 26, a[1] + (c % 2 ? 6 : -6), 6, 0, 7); g.fill(); } } });
     label(150, 108, "RAF airfields");
   }
-  if (kind === "bb-blitz" || kind === "bb-15") { g.fillStyle = night ? "#FDFBF7" : "#1B1F3B"; g.font = "bold 15px system-ui"; g.fillText("London", 810, 45);
+  if (kind === "bb-blitz" || kind === "bb-15") { g.fillStyle = night ? "#FAFAFA" : "#1B1F3B"; g.font = "bold 15px system-ui"; g.fillText("London", 810, 45);
     if (night) for (var f = 0; f < 9; f++) { if (t > 3 + f * .6) { g.fillStyle = "rgba(249,115,22," + (.55 + .3 * Math.sin(t * 6 + f)) + ")"; g.beginPath(); g.arc(780 + (f % 3) * 30, 70 + Math.floor(f / 3) * 14, 10, 0, 7); g.fill(); } } }
   units.forEach(function(u){
-    if (u.side === "SHIP") { if (kind !== "bb-convoy") return; g.fillStyle = "#2C335C"; g.beginPath(); g.ellipse(u.x, u.y, 22, 6, 0, 0, 7); g.fill(); g.fillStyle = "#C2AD89"; g.fillRect(u.x - 4, u.y - 10, 8, 8); return; }
+    if (u.side === "SHIP") { if (kind !== "bb-convoy") return; g.fillStyle = "#2C335C"; g.beginPath(); g.ellipse(u.x, u.y, 22, 6, 0, 0, 7); g.fill(); g.fillStyle = "#A2A2A9"; g.fillRect(u.x - 4, u.y - 10, 8, 8); return; }
     plane(u, t);
   });
   smoke.forEach(function(s){ var p = (t - s.t0) / 2.2; if (p < 0 || p > 1) return; g.fillStyle = (night ? "rgba(120,120,120," : "rgba(40,40,40,") + (.6 * (1 - p)) + ")"; g.beginPath(); g.arc(s.x, s.y + p * 30, 4 + p * 12, 0, 7); g.fill(); });

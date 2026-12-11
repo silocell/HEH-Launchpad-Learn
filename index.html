@@ -11,14 +11,14 @@ try{ var m = document.cookie.match(/(?:^|; )hl_theme=(dark|light|system)/), t = 
      if(t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t); }catch(e){}
 </script>
 <style>
-:root{ --bg:#FBF8F3; --card:#FDFCF9; --ink:#14172E; --soft:#424E99; --rule:#E0E3F4; --bar:#151932; }
+:root{ --bg:#F7F7F7; --card:#FBFBFB; --ink:#14172E; --soft:#424E99; --rule:#E0E3F4; --bar:#151932; }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --bg:#0E1020; --card:#141831; --ink:#E7E9F6; --soft:#8E96CE; --rule:#21274D; --bar:#0A0C1A; } }
 :root[data-theme="dark"]{ --bg:#0E1020; --card:#141831; --ink:#E7E9F6; --soft:#8E96CE; --rule:#21274D; --bar:#0A0C1A; }
 *{box-sizing:border-box} html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
-.top{background:var(--bar);color:#FDFCF9;display:flex;align-items:center;gap:12px;padding:12px 18px}
+.top{background:var(--bar);color:#FBFBFB;display:flex;align-items:center;gap:12px;padding:12px 18px}
 .top b{font-size:1.15rem} .top .sp{flex:1} .top a{color:#C2C7E5;font-size:.85rem;text-decoration:none}
-.top a:hover{color:#FDFCF9}
+.top a:hover{color:#FBFBFB}
 .top b,.top a{white-space:nowrap}
 @media (max-width:480px){ .top{padding:12px 14px} .top .long{display:none} }
 main{max-width:1000px;margin:0 auto;padding:22px 16px 60px}
@@ -27,7 +27,7 @@ h1{margin:0 0 4px} .muted{color:var(--soft)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:14px;margin-top:22px}
 .game{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:16px;color:var(--ink);text-decoration:none;transition:transform .15s,border-color .15s}
 .game:hover{transform:translateY(-2px);border-color:#848ED0}
-.icon{width:56px;height:56px;border-radius:14px;display:grid;place-items:center;font-size:1.8rem;flex:none;color:#FDFCF9}
+.icon{width:56px;height:56px;border-radius:14px;display:grid;place-items:center;font-size:1.8rem;flex:none;color:#FBFBFB}
 .game b{display:block;font-size:1.08rem}
 .game p{margin:4px 0 6px;color:var(--soft);font-size:.9rem}
 .tags{display:flex;gap:6px;flex-wrap:wrap}
@@ -38,14 +38,14 @@ h1{margin:0 0 4px} .muted{color:var(--soft)}
 footer{max-width:1000px;margin:0 auto;padding:0 16px 40px;color:var(--soft);font-size:.85rem}
 footer a{color:inherit}
 @media (prefers-reduced-motion: reduce){ .game{transition:none} .game:hover{transform:none} }
-.today{margin:14px 0 4px;padding:14px 16px;border-radius:16px;border:1px solid var(--rule,#F1E1C9);background:var(--card,#FDFCF9)}
+.today{margin:14px 0 4px;padding:14px 16px;border-radius:16px;border:1px solid var(--rule,#F1E1C9);background:var(--card,#FBFBFB)}
 .today-top{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
 .today-bar{height:10px;border-radius:999px;background:color-mix(in srgb,currentColor 12%,transparent);overflow:hidden;margin:10px 0 6px}
 .today-bar i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,#32876D,#32876D);transition:width .6s}
 .today small{opacity:.75}
 </style>
 <link rel="stylesheet" href="https://civilinitiatives.org/glass.css?b=20261102a">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap"><link rel="stylesheet" href="https://chausima.com/type.css?v=1"><script src="https://chausima.com/skicons.js?v=1" defer></script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"><link rel="stylesheet" href="https://chausima.com/type.css?v=2"><script src="https://chausima.com/skicons.js?v=1" defer></script>
 </head>
 <body>
 <div class="top"><b><svg class="ico-i" viewBox="0 0 24 24" width="1.15em" height="1.15em" style="vertical-align:-.18em;flex:none" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8c3.2 2.4 4.6 6 4 10.2H8c-.6-4.2.8-7.8 4-10.2z"/><circle cx="12" cy="8.5" r="1.6"/><path d="M8 13l-2.8 3.4 3.3-.6M16 13l2.8 3.4-3.3-.6M10.4 16.5l1.6 4 1.6-4"/></svg> HWL Learning</b><div class="sp"></div><a id="backLink" href="https://play.civilinitiatives.org/">← <span class="long">back to </span>Games</a></div>

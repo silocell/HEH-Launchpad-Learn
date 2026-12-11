@@ -15,15 +15,15 @@ if (/^\/HEH-(Homework|Launchpad)-Lab(\/|$)/i.test(location.pathname)) document.d
 <style>
 /* Word Dragons: grow dragons by doing English; battle by answering the
    same questions faster. Players only ever see each other's dragon. */
-:root{ --bg:#FAF6EF; --card:#FDFCF9; --ink:#0F231D; --soft:#5A4A7E; --rule:#D3EFE7; --bar:#0E2720; --a1:#217A60; --a2:#3749C0; --good:#2C8D70; --bad:#D4442E; }
+:root{ --bg:#F4F4F5; --card:#FBFBFB; --ink:#0F231D; --soft:#5A4A7E; --rule:#D3EFE7; --bar:#0E2720; --a1:#217A60; --a2:#3749C0; --good:#2C8D70; --bad:#D4442E; }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --bg:#091713; --card:#0F231D; --ink:#E1F4EE; --soft:#8CC8B6; --rule:#1B3C32; --bar:#110E18; --good:#5ECAAA; --bad:#EA8E7F; } }
 :root[data-theme="dark"]{ --bg:#091713; --card:#0F231D; --ink:#E1F4EE; --soft:#8CC8B6; --rule:#1B3C32; --bar:#110E18; --good:#5ECAAA; --bad:#EA8E7F; }
 *{box-sizing:border-box} [hidden]{display:none!important} html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
 button{font:inherit;cursor:pointer} button:disabled{cursor:default;opacity:.5}
-.labbar{display:none;background:#BE69B6;color:#FDFCF9;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-align:center;padding:5px 12px;text-transform:uppercase}
-.labbar a{color:#FDFCF9;text-transform:none;letter-spacing:0;margin-left:10px} html.lab .labbar{display:block}
-.top{background:var(--bar);color:#FDFCF9;display:flex;align-items:center;gap:12px;padding:10px 18px;position:sticky;top:0;z-index:5}
+.labbar{display:none;background:#BE69B6;color:#FBFBFB;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-align:center;padding:5px 12px;text-transform:uppercase}
+.labbar a{color:#FBFBFB;text-transform:none;letter-spacing:0;margin-left:10px} html.lab .labbar{display:block}
+.top{background:var(--bar);color:#FBFBFB;display:flex;align-items:center;gap:12px;padding:10px 18px;position:sticky;top:0;z-index:5}
 .brand{font-weight:800;font-size:1.15rem;white-space:nowrap} .top .sp{flex:1}
 .chip{background:rgba(255,255,255,.12);border-radius:999px;padding:5px 12px;font-weight:700;white-space:nowrap;font-size:.9rem}
 .top a{color:#B2DCD0;font-size:.85rem;text-decoration:none}
@@ -35,13 +35,13 @@ main{max-width:980px;margin:0 auto;padding:16px 16px 60px}
 .card{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:18px}
 h2{font-size:.9rem;margin:0 0 10px;text-transform:uppercase;letter-spacing:.06em;color:var(--soft)}
 .muted{color:var(--soft)}
-.btn{border:0;border-radius:12px;padding:11px 20px;font-weight:800;color:#FDFCF9;background:linear-gradient(90deg,var(--a1),var(--a2))}
+.btn{border:0;border-radius:12px;padding:11px 20px;font-weight:800;color:#FBFBFB;background:linear-gradient(90deg,var(--a1),var(--a2))}
 .ghost{border:1px solid var(--rule);background:transparent;color:var(--ink);border-radius:12px;padding:9px 14px;font-weight:600}
 .nest{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
 .dragon{text-align:center;position:relative}
 .dragon svg{width:100%;max-width:200px;height:auto}
 .dragon .nm{font-size:1.2rem;font-weight:800}
-.el{display:inline-block;font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:2px 8px;border-radius:999px;color:#FDFCF9}
+.el{display:inline-block;font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:2px 8px;border-radius:999px;color:#FBFBFB}
 .el-fire{background:#DD8F19}.el-stone{background:#665490}.el-storm{background:#7C88D8}.el-ice{background:#293791}
 .meter{height:9px;border-radius:999px;background:var(--rule);overflow:hidden;margin:4px 0 2px}
 .meter>span{display:block;height:100%;border-radius:999px}
@@ -74,13 +74,13 @@ input[type=email],select{font:inherit;padding:10px 12px;border:1px solid var(--r
 @keyframes bob{50%{transform:translateY(-4px)}} .dragon svg .body{animation:bob 2.4s ease-in-out infinite}
 @keyframes wob{25%{transform:rotate(-4deg)}75%{transform:rotate(4deg)}} .dragon svg .egg{transform-origin:60px 80px;animation:wob 2s ease-in-out infinite}
 @media (prefers-reduced-motion: reduce){ .dragon svg .body,.dragon svg .egg{animation:none} }
-.xbtn{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.14);color:#FDFCF9;
+.xbtn{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.14);color:#FBFBFB;
   font:700 22px/1 system-ui,sans-serif;text-decoration:none;border:2px solid rgba(255,255,255,.35);flex:none;margin-left:6px}
 .xbtn:hover{background:rgba(255,255,255,.26)}
 .xbtn:focus-visible{outline:3px solid #F3CD94;outline-offset:2px}
 
 /* ---------- 2026-11 look: habitats, compact cards, stats strip ---------- */
-.hero2{position:relative;overflow:hidden;border-radius:20px;padding:18px 18px 16px;margin-bottom:14px;color:#FDFCF9;background:linear-gradient(120deg,#1A624C,#3749C0 70%,#7C88D8)}
+.hero2{position:relative;overflow:hidden;border-radius:20px;padding:18px 18px 16px;margin-bottom:14px;color:#FBFBFB;background:linear-gradient(120deg,#1A624C,#3749C0 70%,#7C88D8)}
 .hero2 h1{margin:0;font-size:1.5rem;font-weight:900}.hero2 p{margin:4px 0 0;opacity:.92;max-width:34rem}
 .hero2 .big{position:absolute;right:10px;bottom:-18px;font-size:92px;opacity:.2;pointer-events:none}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:14px}
@@ -92,9 +92,9 @@ input[type=email],select{font:inherit;padding:10px 12px;border:1px solid var(--r
 .hab svg{width:112px;height:auto;position:relative}
 .hab::after{content:"";position:absolute;left:8%;right:8%;bottom:10px;height:12px;border-radius:50%;background:rgba(0,0,0,.18)}
 .hab-fire{background:radial-gradient(circle at 70% 20%,#F3CD94,transparent 40%),linear-gradient(#EBAB4C,#B13724)}
-.hab-stone{background:radial-gradient(circle at 70% 20%,#FAF6EF,transparent 40%),linear-gradient(#BFAA87,#392F51)}
+.hab-stone{background:radial-gradient(circle at 70% 20%,#F4F4F5,transparent 40%),linear-gradient(#9F9FA7,#392F51)}
 .hab-storm{background:radial-gradient(circle at 70% 20%,#E8EAF7,transparent 40%),linear-gradient(#97A1E2,#323C7D)}
-.hab-ice{background:radial-gradient(circle at 70% 20%,#FDFCF9,transparent 40%),linear-gradient(#838FDD,#253079)}
+.hab-ice{background:radial-gradient(circle at 70% 20%,#FBFBFB,transparent 40%),linear-gradient(#838FDD,#253079)}
 .dinfo{padding:12px 14px;min-width:0}
 .dinfo .nm{font-size:1.15rem;font-weight:900;margin-bottom:2px;overflow-wrap:anywhere}
 .dinfo .sub{font-size:.82rem;color:var(--soft);margin-bottom:6px}
@@ -113,7 +113,7 @@ input.codein{font:800 1.2rem ui-monospace,Menlo,Consolas,monospace;letter-spacin
 <script src="learn.js?b=20261114a"></script>
 <script src="https://civilinitiatives.org/games-gate.js?b=20261027h"></script>
 <link rel="stylesheet" href="https://civilinitiatives.org/glass.css?b=20261102a">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap"><link rel="stylesheet" href="https://chausima.com/type.css?v=1"><script src="https://chausima.com/skicons.js?v=1" defer></script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"><link rel="stylesheet" href="https://chausima.com/type.css?v=2"><script src="https://chausima.com/skicons.js?v=1" defer></script>
 </head>
 <body>
 <div class="labbar">Lab — things here are being tried out and may break <a href="https://civilinitiatives.org/">back to the Launchpad</a></div>

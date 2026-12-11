@@ -1,21 +1,21 @@
 /* kit.css - the look shared by Brainstorm Maths, XP Reader, Chemically
    Scientific and Word Passport. Each app sets --ac (its colour) and --ac2. */
-:root{ --bg:#FBF8F2; --card:#FDFCF9; --ink:#151933; --soft:#485294; --rule:#DCDFF3; --row:#FAF6F0; --good:#24715A; --bad:#B13724; --warn:#C98116; --bar:#171B3A; --ac:#3D4FC0; --ac2:#3749C0; }
+:root{ --bg:#F6F6F7; --card:#FBFBFB; --ink:#151933; --soft:#485294; --rule:#DCDFF3; --row:#F5F5F5; --good:#24715A; --bad:#B13724; --warn:#C98116; --bar:#171B3A; --ac:#3D4FC0; --ac2:#3749C0; }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --bg:#0D1020; --card:#14182F; --ink:#E7E9F7; --soft:#9199CD; --rule:#22284E; --row:#191E3B; --good:#5ECAAA; --bad:#EA8E7F; --warn:#E9A136; --bar:#0A0C1A; } }
 :root[data-theme="dark"]{ --bg:#0D1020; --card:#14182F; --ink:#E7E9F7; --soft:#9199CD; --rule:#22284E; --row:#191E3B; --good:#5ECAAA; --bad:#EA8E7F; --warn:#E9A136; --bar:#0A0C1A; }
 *{box-sizing:border-box} [hidden]{display:none!important} html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
 button,input,select{font:inherit;color:inherit}
 button{cursor:pointer}
-.labbar{display:none;background:#BE69B6;color:#FDFCF9;font:700 .72rem system-ui,sans-serif;letter-spacing:.06em;text-align:center;padding:5px 12px;text-transform:uppercase}
+.labbar{display:none;background:#BE69B6;color:#FBFBFB;font:700 .72rem system-ui,sans-serif;letter-spacing:.06em;text-align:center;padding:5px 12px;text-transform:uppercase}
 html.lab .labbar{display:block}
-.k-top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;padding:10px 16px;background:var(--bar);color:#FDFCF9}
+.k-top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;padding:10px 16px;background:var(--bar);color:#FBFBFB}
 .k-top .k-brand{font-weight:800;font-size:1.08rem;display:flex;align-items:center;gap:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .k-top .k-sp{flex:1}
 .k-top .k-xp{font-weight:800;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.14);white-space:nowrap;font-variant-numeric:tabular-nums}
-.k-top a{color:#FDFCF9;text-decoration:none;font-weight:700;opacity:.9;white-space:nowrap}
+.k-top a{color:#FBFBFB;text-decoration:none;font-weight:700;opacity:.9;white-space:nowrap}
 main.k{max-width:860px;margin:0 auto;padding:18px 14px 80px}
-.k-hero{border-radius:22px;padding:20px;color:#FDFCF9;background:linear-gradient(120deg,var(--ac),var(--ac2));margin-bottom:16px;position:relative;overflow:hidden}
+.k-hero{border-radius:22px;padding:20px;color:#FBFBFB;background:linear-gradient(120deg,var(--ac),var(--ac2));margin-bottom:16px;position:relative;overflow:hidden}
 .k-hero h1{margin:0 0 4px;font-size:clamp(1.5rem,5vw,2rem);letter-spacing:-.02em}
 .k-hero p{margin:0;opacity:.92;max-width:52ch}
 .k-hero .k-big{position:absolute;right:14px;bottom:-14px;font-size:96px;opacity:.18;pointer-events:none}
@@ -31,7 +31,7 @@ main.k{max-width:860px;margin:0 auto;padding:18px 14px 80px}
 .k-row .k-t small{display:block;font-weight:500;color:var(--soft);font-size:.82rem}
 .k-pc{font-weight:700;font-variant-numeric:tabular-nums;min-width:4ch;text-align:right}
 .k-pc.full{color:var(--good)} .k-pc.part{color:var(--warn)} .k-pc.none{color:var(--soft)}
-.k-btn{border:0;border-radius:999px;padding:10px 18px;font-weight:800;background:var(--ac);color:#FDFCF9;white-space:nowrap;min-width:7.5em}
+.k-btn{border:0;border-radius:999px;padding:10px 18px;font-weight:800;background:var(--ac);color:#FBFBFB;white-space:nowrap;min-width:7.5em}
 .k-btn.done{background:transparent;border:1.5px solid var(--rule);color:var(--good)}
 .k-btn.ghost{background:transparent;border:1.5px solid var(--rule);color:var(--ink)}
 .k-btn[disabled]{opacity:.5;cursor:default}
@@ -79,7 +79,7 @@ main.k{max-width:860px;margin:0 auto;padding:18px 14px 80px}
 .k-note{color:var(--soft);font-size:.9rem}
 .k-sel{display:flex;gap:8px;flex-wrap:wrap;margin:0 12px 12px}
 .k-sel button{border:1.5px solid var(--rule);background:var(--card);border-radius:999px;padding:8px 14px;font-weight:700}
-.k-sel button[aria-pressed="true"]{background:var(--ac);border-color:var(--ac);color:#FDFCF9}
+.k-sel button[aria-pressed="true"]{background:var(--ac);border-color:var(--ac);color:#FBFBFB}
 footer.k{text-align:center;color:var(--soft);font-size:.85rem;padding:10px 16px 30px}
 @media (max-width:420px){ .k-row{gap:8px;padding:10px 10px 10px 12px} .k-row .k-btn{min-width:0;padding:9px 12px;font-size:.92rem} .k-q{padding:14px} }
 @media (max-width:300px){ .k-row{flex-wrap:wrap} .k-row .k-t{flex:1 1 100%} }
@@ -87,7 +87,7 @@ footer.k{text-align:center;color:var(--soft);font-size:.85rem;padding:10px 16px 
 
 /* the app switcher (one hat over all the homework apps) */
 .k-top{position:sticky}
-.k-switch{background:transparent;border:0;color:#FDFCF9;padding:6px 8px;margin:-6px -8px;border-radius:10px;font:inherit;font-weight:800;font-size:1.05rem;cursor:pointer;max-width:70vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.k-switch{background:transparent;border:0;color:#FBFBFB;padding:6px 8px;margin:-6px -8px;border-radius:10px;font:inherit;font-weight:800;font-size:1.05rem;cursor:pointer;max-width:70vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .k-switch:hover,.k-switch[aria-expanded="true"]{background:rgba(255,255,255,.12)}
 .k-menu{position:absolute;top:calc(100% + 4px);left:10px;z-index:40;min-width:250px;background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:16px;padding:6px;box-shadow:0 18px 40px -12px rgba(0,0,0,.4)}
 .k-top .k-mi{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;color:var(--ink);text-decoration:none;opacity:1;font-weight:600}

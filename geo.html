@@ -16,13 +16,13 @@ if (/^lab\./i.test(location.hostname) || /^\/HEH-(Homework|Launchpad)-Lab(\/|$)/
    Where a place has a well-known wrong answer (Sydney for Australia,
    Istanbul for Turkey) that wrong answer is one of the options, so you
    can't pass by ruling things out on sight. */
-:root{ --bg:#ECF8F4; --card:#FDFCF9; --ink:#12152B; --soft:#7C4D77; --rule:#CDEEE4; --bar:#151936; --a1:#2B3573; --a2:#24614F; --good:#296C58; --bad:#AF3926; }
+:root{ --bg:#ECF8F4; --card:#FBFBFB; --ink:#12152B; --soft:#7C4D77; --rule:#CDEEE4; --bar:#151936; --a1:#2B3573; --a2:#24614F; --good:#296C58; --bad:#AF3926; }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --bg:#0B0D1B; --card:#101327; --ink:#E1F4EE; --soft:#7BC7B0; --rule:#1B2142; --bar:#170F16; --good:#64C4A7; --bad:#E59184; } }
 :root[data-theme="dark"]{ --bg:#0B0D1B; --card:#101327; --ink:#E1F4EE; --soft:#7BC7B0; --rule:#1B2142; --bar:#170F16; --good:#64C4A7; --bad:#E59184; }
 *{box-sizing:border-box} [hidden]{display:none!important} html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
 button{font:600 15px/1.2 inherit;cursor:pointer;font-family:inherit}
-.labbar{display:none;background:#B077AB;color:#FDFCF9;font:700 .72rem system-ui,sans-serif;letter-spacing:.06em;text-align:center;padding:5px 12px;text-transform:uppercase}
+.labbar{display:none;background:#B077AB;color:#FBFBFB;font:700 .72rem system-ui,sans-serif;letter-spacing:.06em;text-align:center;padding:5px 12px;text-transform:uppercase}
 html.lab .labbar{display:block}
 .top{background:var(--bar);color:#D6F1E9;display:flex;align-items:center;gap:12px;padding:10px 18px;white-space:nowrap}
 .brand{font-weight:800;font-size:1.1rem} .top .sp{flex:1} .top a{color:#AEE1D2;font-size:.85rem;text-decoration:none}
@@ -35,7 +35,7 @@ h1{margin:0 0 6px;font-size:1.6rem} .muted{color:var(--soft)}
 .topic small{color:var(--soft);font-weight:400}
 .bar{height:6px;border-radius:999px;background:var(--rule);overflow:hidden} .bar i{display:block;height:100%;background:var(--a1)}
 .topic.weak{border-color:color-mix(in srgb,var(--a1) 55%,var(--rule))}
-.btn{border:0;border-radius:12px;padding:11px 20px;color:#FDFCF9;background:linear-gradient(90deg,var(--a1),var(--a2))}
+.btn{border:0;border-radius:12px;padding:11px 20px;color:#FBFBFB;background:linear-gradient(90deg,var(--a1),var(--a2))}
 .ghost{border:1px solid var(--rule);background:transparent;color:var(--ink);border-radius:12px;padding:9px 14px}
 .head{display:flex;align-items:center;gap:10px;margin-bottom:12px}
 .dots{display:flex;gap:4px;flex:1} .dots i{flex:1;height:8px;border-radius:999px;background:var(--rule)}
@@ -61,7 +61,7 @@ h1{margin:0 0 6px;font-size:1.6rem} .muted{color:var(--soft)}
 <script src="geo-facts.js?b=20261027a"></script>
 <script src="https://civilinitiatives.org/games-gate.js?b=20261027h" data-kind="learning"></script>
 <link rel="stylesheet" href="https://civilinitiatives.org/glass.css?b=20261102a">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap"><link rel="stylesheet" href="https://chausima.com/type.css?v=1"><script src="https://chausima.com/skicons.js?v=1" defer></script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"><link rel="stylesheet" href="https://chausima.com/type.css?v=2"><script src="https://chausima.com/skicons.js?v=1" defer></script>
 </head>
 <body>
 <div class="labbar">Lab</div>

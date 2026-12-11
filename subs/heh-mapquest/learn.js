@@ -103,7 +103,7 @@
     t.setAttribute("role", "status");
     t.textContent = "🍀 Lucky! +🪙" + n + " Launchpad Pound" + (n === 1 ? "" : "s") + " - you have " + total + ".";
     t.style.cssText = "position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:99999;padding:12px 18px;border-radius:999px;" +
-      "background:linear-gradient(90deg,#C98116,#C98116);color:#FDFCF9;font:700 15px/1.2 system-ui,sans-serif;box-shadow:0 12px 30px -10px rgba(0,0,0,.5);" +
+      "background:linear-gradient(90deg,#C98116,#C98116);color:#FBFBFB;font:700 15px/1.2 system-ui,sans-serif;box-shadow:0 12px 30px -10px rgba(0,0,0,.5);" +
       "pointer-events:none;transition:opacity .4s";
     document.body.appendChild(t);
     setTimeout(function () { t.style.opacity = "0"; }, 3200);
@@ -300,7 +300,7 @@
     if (!toastEl) {
       toastEl = document.createElement("div"); toastEl.setAttribute("role", "status");
       toastEl.style.cssText = "position:fixed;left:50%;top:calc(62px + env(safe-area-inset-top));z-index:99998;transform:translate(-50%,-12px);opacity:0;" +
-        "padding:10px 18px;border-radius:999px;color:#FDFCF9;font:800 15px/1.2 system-ui,sans-serif;box-shadow:0 12px 30px -10px rgba(0,0,0,.45);" +
+        "padding:10px 18px;border-radius:999px;color:#FBFBFB;font:800 15px/1.2 system-ui,sans-serif;box-shadow:0 12px 30px -10px rgba(0,0,0,.45);" +
         "pointer-events:none;transition:opacity .25s,transform .35s cubic-bezier(.2,.9,.3,1.3);white-space:nowrap;max-width:calc(100vw - 24px);overflow:hidden;text-overflow:ellipsis";
       document.body.appendChild(toastEl);
     }
